@@ -1,11 +1,11 @@
 {
-  "version": "v2.5.50",
-  "notes": "v2.5.50. Client portal: new design, Data workspace, guided flows, in-house e-signature, client POs, item-by-item approval, build progress, parts, milestones, gallery, reports, live 3D view with a client, ARIA GROUP only names. Portal management in AOS: visual Overview, project doors, per-space exposure, prospects, countersign setting. 3D viewer: new layout, activity heat, step viewer controls, full guide. Model notes: types, builds, tags, filters, pins, explorer. eBOM: rev 0 releases at 0; a rev change never marks a part released. Production: mBOM landing, Build Tracker, Find part page; Old pages toggle removed. Operations Intelligence: Tool usage, ECN client POs. Quality, purchasing, roles, badges and document-folder fixes.",
-  "pub_date": "2026-11-25T07:59:08Z",
+  "version": "v2.5.51",
+  "notes": "v2.5.51. Ad hoc parts: move one or many into the mBOM (with Put back), Find & merge and Find & replace, Export to Excel, the list scrolls to its last row. Every page scrolls to its end; a cleaner BOM tree with Top / Bottom. Client POs: allocate PO funds to picked builds; client PO numbers list every approved PO. Build dates: one build's ship date stays on that build (Projects card too); clearing a build date saves. Quality: the CAPA effectiveness check is its own item; the CAPA list is for CAPA holders; no dead Perform Scrap on part or lot NCRs. Travelers: cards follow the live route; return to vendor without a PO; the travelers list counts the step clock. Rev-up questions name who did the work. Today is the plant's day. CNC Analytics counts the end day. A lot number is not a sheet size.",
+  "pub_date": "2026-12-01T19:38:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ0RDOHBmMUw5azZTdE5QZU1hRFJyaytBYUhBcWpnYk9yUGVpUzd6TGt3b1c2eGI2M3Z6dk5MUzEzLzZvL29BeTBiN2kxZXBMSnFGK1BsdUJiRUxMUjNFRVFWSGFLNXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTkzNDAzCWZpbGU6QU9TXzNfMi41LjUwX3g2NF9lbi1VUy5tc2kuemlwCjhFQ09YdmFqRjBOSDNpR0xFQzFnUUh3dUQ1dWFHYmVLeXAvWm8zV1lzQ0hCRmFhZ2xxWG9PVGllS1VCOEZqL2VBN1cyQWFPRWZuTzZ5RGV3eGZhQkN3PT0K",
-      "url": "https://github.com/kcain-aria-group/Aria-Group-AOS-Updates/raw/main/AOS_3_2.5.50_x64_en-US.msi.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRkZHbjcyNUdMT2xxRmo4MEpGQzdBdDZOVm00M3RncHN5RVNDWHorOEExL01KQmU4OTh4WU13WC9mZXVSRGRoQmJMajFzUWxlZ3hCcVBvYVdNSXRkRFcydjhVV2p5UkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUzODU3CWZpbGU6QU9TXzNfMi41LjUxX3g2NF9lbi1VUy5tc2kuemlwCmFBSGZtQ3B5eXFqemFNdTdxVGJ2T3B2QjhXcnhZOGNpMHhkM2NOMDRpMkhoMDR3RkhtZ1pVQmovZzJrbFdCSnlBV1ByaVMyc2hVSDNvYXFzQ3VaWkF3PT0K",
+      "url": "https://github.com/kcain-aria-group/Aria-Group-AOS-Updates/raw/main/AOS_3_2.5.51_x64_en-US.msi.zip"
     }
   }
 }
