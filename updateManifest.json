@@ -1,11 +1,11 @@
 {
-  "version": "v2.5.52",
-  "notes": "v2.5.52. My steps; decide a traveler's router rev after the publish; NC and buck chips on CNC cards; the department board fits again. Cut kits carry their roll's out-life, and a Freezer page under Production. Tool notes save with every button. Choose what an NCR export includes (Client copy leaves out costs). A quote's first Calc Sheet is Rev 0. Labour codes stay open while people are punched in. Quote spans follow the plant's day. Engineering Utilities. Badge Printer roles. CNC programmer rankings are for managers. Shared sign-ins and the CNC board.",
-  "pub_date": "2026-12-03T03:05:32Z",
+  "version": "v2.5.53",
+  "notes": "v2.5.53. Crew schedule; Build plan starts with a summary; Travelers and Analytics fold and drill down; Explode by assembly; Bubble IDs and one Export button; Build flow on the explode; Parts hidden in CATIA open hidden; Hardware and purchased items stay last; Client PO uploads work again, and from an ECN; Print hardware and kit labels from the BOM; The BOM's filters stand on their own; Risk owners and CAPA assignees are picked, not typed; Clean part text on the Freezer page; The Catalog, Inventory and the Risk register follow their roles; No access pages name the right roles; Shared sign-ins are told their own words; AOS links survive a sign-in; Root Admins hear when Microsoft refuses an AOS secret.",
+  "pub_date": "2026-12-04T16:55:04Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRkZHbjcyNUdMT3NMUVdPNE9FckMwWEIvTE1RRDlnZE0rWWhyYXlhdm1kUUJ2Z2R1VnhrV2NEV1M3Y0JnYWc3N0lDQURodytzQVBVRFpEdjF0UG1UQzNtaXhGYzJJSEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjY3MDk5CWZpbGU6QU9TXzNfMi41LjUyX3g2NF9lbi1VUy5tc2kuemlwCmhlMlFDanZMM1lkb0NCSG9WU2pXaFpWVGpuTFIyQndobzRhL0VsOVpXNE5xb0REaGxSVGR0NUFSRzcwQWMwNlhjWUFIVlJKR1cvb3hMUnFEUjdERURBPT0K",
-      "url": "https://github.com/kcain-aria-group/Aria-Group-AOS-Updates/raw/main/AOS_3_2.5.52_x64_en-US.msi.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRkZHbjcyNUdMT3NiSloxdGtyVjRLajYwZWE1RkkrTkNVOTA0TG12RnBmR3lDcTZpVmxPeEo3QzJwcWVadVVVYXJVajhDYmVxc001WGViYUlKTU9NYWdSaVBnazdwVkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDAzMjM0CWZpbGU6QU9TXzNfMi41LjUzX3g2NF9lbi1VUy5tc2kuemlwCmhkbkI2aklLMC94NThBZG1mRytWMTVmeC9KaXpZSzNKbUVBOEp5a3FQNE5CQ3JGWFZRVSt4WURNOFVTaHp5SmV0a0NIZUJIRDBIa09DOTE1VGxrSURRPT0K",
+      "url": "https://github.com/kcain-aria-group/Aria-Group-AOS-Updates/raw/main/AOS_3_2.5.53_x64_en-US.msi.zip"
     }
   }
 }
